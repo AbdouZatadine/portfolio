@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdou Zatadini - Data Scientist & Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-grid"></div>
+    <div class="blob-wrapper">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header class="header" id="header">
+        <nav class="header-nav">
+            <a class="nav-brand" href="#home">
+                <div class="nav-brand-logo">AZ<span>.</span></div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Accueil</a></li>
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#process">Mon Process</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#experience">Parcours</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="Changer le thème">
+                    <i class="fa-solid fa-moon" id="themeIcon"></i>
+                </button>
+                <a class="nav-pill" href="#contact">
+                    <span class="nav-pill-icon"><i class="fa-solid fa-envelope"></i></span>
+                    Me contacter
+                </a>
+                <button class="nav-menu" id="navToggle" type="button">
+                    <span></span><span></span>
+                </button>
+            </div>
+        </nav>
+        <div class="nav-mobile" id="navMobile">
+            <div class="nav-mobile-inner">
+                <div class="nav-mobile-links">
+                    <a href="#home"><span>Accueil</span></a>
+                    <a href="#about"><span>À Propos</span></a>
+                    <a href="#process"><span>Mon Process</span></a>
+                    <a href="#projects"><span>Projets</span></a>
+                    <a href="#experience"><span>Parcours</span></a>
+                    <a href="#contact"><span>Contact</span></a>
+                </div>
+                <div class="nav-mobile-footer">
+                    <p class="nav-mobile-label">Réseaux</p>
+                    <div class="nav-mobile-socials">
+                        <a href="https://github.com/AbdouZatadine" target="_blank">GitHub</a>
+                        <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+                        <a href="mailto:Zatadineabdou12@gmail.com">Email</a>
+                        <a href="https://wa.me/221776491345" target="_blank">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <div class="availability-badge">
+                        <span class="dot"></span> Disponible pour stage / CDI
+                    </div>
+                    <h1 class="hero-title">
+                        Abdou <span class="hero-title-accent">Zatadini</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Étudiant en <strong>Master 2 Data Science & Génie Logiciel</strong>.
+                        Je combine l'analyse de données complexes et le développement d'architectures logicielles fiables.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#projects">Voir mes projets <i class="fa-solid fa-arrow-right"></i></a>
+                        <a class="btn btn-outline" href="#contact">Me contacter</a>
+                    </div>
+                    <div class="hero-tags">
+                        <span>Python</span>
+                        <span>Machine Learning</span>
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>Flutter</span>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-illustration">
+                        <div class="floating-badge badge-1">
+                            <span class="badge-icon"><i class="fa-solid fa-brain"></i></span>
+                            <span class="badge-text">Machine Learning</span>
+                        </div>
+                        <div class="floating-badge badge-2">
+                            <span class="badge-icon"><i class="fa-solid fa-code"></i></span>
+                            <span class="badge-text">Software Eng.</span>
+                        </div>
+                        <div class="floating-badge badge-3">
+                            <span class="badge-icon"><i class="fa-solid fa-chart-pie"></i></span>
+                            <span class="badge-text">Data Science</span>
+                        </div>
+                        <div class="hero-photo-wrapper">
+                            <img alt="Abdou Zatadini" class="hero-photo" src="pho.jpeg"/>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-visual">
+                        <div class="about-photo-wrap">
+                            <img alt="Abdou Zatadini" class="about-photo" src="apro.jpeg"/>
+                        </div>
+                        <div class="about-deco-box"></div>
+                    </div>
+                    <div class="about-content">
+                        <p class="section-subtitle">Qui suis-je ?</p>
+                        <h2 class="section-title">Valoriser vos données,<br>concevoir vos applications</h2>
+                        <p class="about-desc">
+                            Je suis <strong>Abdou Zatadini</strong>, développeur et data scientist basé à <strong>Dakar (Maristes)</strong>.
+                            Mon objectif est de structurer, analyser et valoriser vos données complexes tout en construisant des systèmes logiciels robustes.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-card">
+                                <span class="stat-number">4+</span>
+                                <span class="stat-label">Ans d'études</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">10+</span>
+                                <span class="stat-label">Projets livrés</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">95%</span>
+                                <span class="stat-label">Rigueur & Qualité</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESS -->
+        <section class="process-section" id="process">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-subtitle">Méthodologie</p>
+                    <h2 class="section-title">Comment je travaille</h2>
+                </div>
+                <div class="process-grid">
+                    <article class="process-card">
+                        <span class="process-num">01</span>
+                        <h3 class="process-card-title">Cadrage &amp; UX</h3>
+                        <p class="process-card-desc">Analyse précise de vos besoins, conception de l'architecture et wireframing pour garantir une expérience utilisateur intuitive.</p>
+                    </article>
+                    <article class="process-card">
+                        <span class="process-num">02</span>
+                        <h3 class="process-card-title">Code &amp; Logique</h3>
+                        <p class="process-card-desc">Développement soigné front-end et back-end avec des technologies modernes. Vitesse, propreté et maintenabilité du code.</p>
+                    </article>
+                    <article class="process-card">
+                        <span class="process-num">03</span>
+                        <h3 class="process-card-title">Tests &amp; Sécurité</h3>
+                        <p class="process-card-desc">Tests rigoureux sur plusieurs appareils, optimisation SEO et renforcement de la sécurité pour un produit final sans failles.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="projects-section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-subtitle">Portfolio</p>
+                    <h2 class="section-title">Projets Récents</h2>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-image-container">
+                            <div class="browser-header">
+                                <span class="browser-dot"></span>
+                                <span class="browser-dot"></span>
+                                <span class="browser-dot"></span>
+                            </div>
+                            <img alt="Détection de Fraude" src="fraud_detection.png"/>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-tag">Machine Learning</span>
+                                <span class="project-status">Terminé</span>
+                            </div>
+                            <h3 class="project-title">Détection de Fraude</h3>
+                            <p class="project-description">Modèle de classification pour identifier des anomalies et transactions frauduleuses en temps réel avec tableau de bord interactif (Flask/React).</p>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-image-container">
+                            <div class="browser-header">
+                                <span class="browser-dot"></span>
+                                <span class="browser-dot"></span>
+                                <span class="browser-dot"></span>
+                            </div>
+                            <img alt="Chatbot NLP" src="nlp_chatbot.png"/>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-tag">NLP / IA</span>
+                                <span class="project-status">Terminé</span>
+                            </div>
+                            <h3 class="project-title">Chatbot NLP</h3>
+                            <p class="project-description">Agent conversationnel intelligent basé sur le traitement du langage naturel (NLP) développé pour l'université UADB.</p>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-image-container">
+                            <div class="browser-header">
+                                <span class="browser-dot"></span>
+                                <span class="browser-dot"></span>
+                                <span class="browser-dot"></span>
+                            </div>
+                            <img alt="Gestion de Loyer" src="rent_management.png"/>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-tag">Génie Logiciel</span>
+                                <span class="project-status">Terminé</span>
+                            </div>
+                            <h3 class="project-title">Gestion de Loyer</h3>
+                            <p class="project-description">Application web SPA d'administration immobilière facilitant les contrats, les paiements et le suivi financier (MERN stack).</p>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-image-container">
+                            <div class="browser-header">
+                                <span class="browser-dot"></span>
+                                <span class="browser-dot"></span>
+                                <span class="browser-dot"></span>
+                            </div>
+                            <img alt="App Certificat de Domicile" src="domicile_certificate.png"/>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-tag">Mobile / Flutter</span>
+                                <span class="project-status">Terminé</span>
+                            </div>
+                            <h3 class="project-title">App Certificat de Domicile</h3>
+                            <p class="project-description">Application mobile permettant de générer hors-ligne des certificats officiels de domicile avec base SQLite.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section class="experience-section" id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-subtitle">Mon Parcours</p>
+                    <h2 class="section-title">Études & Expériences</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2024 - 2025</div>
+                        <div class="timeline-content">
+                            <h3>Master 2 – Data Science & Génie Logiciel</h3>
+                            <span class="timeline-location"><i class="fas fa-university"></i> UADB</span>
+                            <p>Spécialisation dans les architectures logicielles distribuées, le Machine Learning, le Deep Learning et le Big Data.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item highlighted">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2024 (6 mois)</div>
+                        <div class="timeline-content">
+                            <h3>Stage en Analyse de Données & IA</h3>
+                            <span class="timeline-location"><i class="fas fa-building"></i> Vokeno</span>
+                            <p>Stage pratique de 6 mois centré sur l'ingénierie des données et le déploiement de modèles prédictifs d'intelligence artificielle.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2023 (6 mois)</div>
+                        <div class="timeline-content">
+                            <h3>Formation en Analyse de Données</h3>
+                            <span class="timeline-location"><i class="fas fa-certificate"></i> Certifiée</span>
+                            <p>Formation intensive axée sur la manipulation statistique, le nettoyage de données et la data visualisation avancée.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2022</div>
+                        <div class="timeline-content">
+                            <h3>Stage en Développement Informatique</h3>
+                            <span class="timeline-location"><i class="fas fa-building"></i> Devit</span>
+                            <p>Développement de modules web responsifs à l'aide d'HTML, CSS, JavaScript et PHP.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2021 - 2024</div>
+                        <div class="timeline-content">
+                            <h3>Licence Pro en Génie Informatique</h3>
+                            <span class="timeline-location"><i class="fas fa-university"></i> UNIPRO</span>
+                            <p>Acquisition de fondamentaux solides en algorithmique, POO, bases de données et réseaux.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-subtitle">Discutons</p>
+                    <h2 class="section-title">Me Contacter</h2>
+                </div>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h3>Un projet ou une opportunité ?</h3>
+                        <p>N'hésitez pas à me contacter directement par mail, WhatsApp ou via les réseaux sociaux.</p>
+                        <div class="contact-cards">
+                            <a class="contact-card" href="mailto:Zatadineabdou12@gmail.com">
+                                <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <span class="contact-card-label">Email</span>
+                                    <span class="contact-card-value">Zatadineabdou12@gmail.com</span>
+                                </div>
+                            </a>
+                            <a class="contact-card" href="https://github.com/AbdouZatadine" target="_blank">
+                                <div class="contact-card-icon"><i class="fa-brands fa-github"></i></div>
+                                <div>
+                                    <span class="contact-card-label">GitHub</span>
+                                    <span class="contact-card-value">github.com/AbdouZatadine</span>
+                                </div>
+                            </a>
+                            <a class="contact-card whatsapp-card" href="https://wa.me/221776491345" target="_blank">
+                                <div class="contact-card-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                                <div>
+                                    <span class="contact-card-label">WhatsApp</span>
+                                    <span class="contact-card-value">+221 77 649 13 45</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-form-wrap">
+                        <form action="https://api.web3forms.com/submit" class="contact-form" id="contact-form" method="POST">
+                            <input type="hidden" name="access_key" value="c005e32a-75ce-44a2-81aa-9803085d973e">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contactName">Nom</label>
+                                    <input id="contactName" name="name" placeholder="Votre Nom" required type="text">
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactEmail">Email</label>
+                                    <input id="contactEmail" name="email" placeholder="votre@email.com" required type="email">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactMessage">Message</label>
+                                <textarea id="contactMessage" name="message" placeholder="Votre message..." required rows="5"></textarea>
+                            </div>
+                            <button class="btn btn-primary contact-submit" type="submit" style="width:100%;justify-content:center;">
+                                <span>Envoyer le message</span> <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; <span id="year"></span> Abdou Zatadini. Tous droits réservés.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/AbdouZatadine" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="mailto:Zatadineabdou12@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://wa.me/221776491345" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/221776491345" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
